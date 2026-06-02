@@ -1,2 +1,27 @@
-# SCT_ML_3
-This project uses a Support Vector Machine (SVM) to classify cat and dog images. The images are processed using OpenCV and the model is trained using Scikit-learn.
+# 🐱🐶 Cat vs Dog Classification using SVM
+
+## 📌 Task
+SkillCraft Technology Internship  
+Classify cats and dogs using SVM.
+
+## 📂 Dataset
+Cats and Dogs images from Kaggle dataset.
+
+## ⚙️ Tools Used
+Python, OpenCV, NumPy, Scikit-learn
+
+## 🚀 Working
+- Load images
+- Resize and convert to grayscale
+- Flatten images
+- Train SVM model
+- Predict and evaluate
+
+## ▶️ Run
+```bash
+pip install numpy opencv-python scikit-learn
+python main.py
+
+Output
+Accuracy score
+Classification report
